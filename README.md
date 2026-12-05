@@ -263,6 +263,11 @@ Screenshots in `docs/` were taken with headless Edge from `report.html` of `gene
 
 ![Benford view, dark](docs/benford-dark.png)
 
+## Related projects
+
+- [ledger-recon](https://github.com/chasebuilds/ledger-recon): bank and ledger reconciliation
+- [ap-match](https://github.com/chasebuilds/ap-match): accounts payable three-way matching
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
