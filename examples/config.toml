@@ -1,0 +1,55 @@
+# je-testing settings for the synthetic ledger
+[general]
+top_n = 25
+
+[round]
+multiples = [1000, 500]
+endings = ["000", "999"]
+min_amount = 1000
+
+[calendar]
+holidays = ["2025-01-01", "2025-01-20", "2025-02-17", "2025-05-26", "2025-06-19", "2025-07-04", "2025-09-01", "2025-10-13", "2025-11-11", "2025-11-27", "2025-12-25"]
+business_start = "07:00"
+business_end = "19:00"
+exclude_sources = ["system"]
+
+[thresholds]
+approval = [10000, 50000]
+below_pct = 0.05
+
+[duplicates]
+near_days = 3
+
+[unusual]
+rare_pair_max = 2
+min_user_entries = 30
+seldom_max_entries = 3
+
+[sensitive]
+manual_sources = ["manual"]
+account_types = ["revenue", "cash"]
+
+[period]
+close_lag_days = 5
+backdate_days = 30
+
+[benford]
+min_amount = 10
+spike_z = 3.0
+
+[weights]
+unbalanced = 5
+split_entries = 4
+duplicate_exact = 4
+below_threshold = 3
+rare_user_account = 3
+manual_revenue_cash = 3
+after_close = 3
+backdated = 3
+weekend = 2
+holiday = 2
+after_hours = 2
+duplicate_near = 2
+seldom_used_account = 2
+round_amount = 1
+benford_spike = 1
