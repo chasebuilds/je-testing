@@ -267,6 +267,7 @@ Screenshots in `docs/` were taken with headless Edge from `report.html` of `gene
 
 - [ledger-recon](https://github.com/chasebuilds/ledger-recon): bank and ledger reconciliation
 - [ap-match](https://github.com/chasebuilds/ap-match): accounts payable three-way matching
+- [gl-close](https://github.com/chasebuilds/gl-close): month-end close accruals, schedules, close calendar and tie-outs
 
 ## License
 
